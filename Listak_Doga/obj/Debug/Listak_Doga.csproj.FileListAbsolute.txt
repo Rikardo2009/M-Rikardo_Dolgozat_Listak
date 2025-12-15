@@ -1,0 +1,8 @@
+C:\Users\tanulo\source\repos\Makula Elemér Rikárdó\Listak_Doga\bin\Debug\Listak_Doga.exe.config
+C:\Users\tanulo\source\repos\Makula Elemér Rikárdó\Listak_Doga\bin\Debug\Listak_Doga.exe
+C:\Users\tanulo\source\repos\Makula Elemér Rikárdó\Listak_Doga\bin\Debug\Listak_Doga.pdb
+C:\Users\tanulo\source\repos\Makula Elemér Rikárdó\Listak_Doga\obj\Debug\Listak_Doga.csproj.AssemblyReference.cache
+C:\Users\tanulo\source\repos\Makula Elemér Rikárdó\Listak_Doga\obj\Debug\Listak_Doga.csproj.SuggestedBindingRedirects.cache
+C:\Users\tanulo\source\repos\Makula Elemér Rikárdó\Listak_Doga\obj\Debug\Listak_Doga.csproj.CoreCompileInputs.cache
+C:\Users\tanulo\source\repos\Makula Elemér Rikárdó\Listak_Doga\obj\Debug\Listak_Doga.exe
+C:\Users\tanulo\source\repos\Makula Elemér Rikárdó\Listak_Doga\obj\Debug\Listak_Doga.pdb
